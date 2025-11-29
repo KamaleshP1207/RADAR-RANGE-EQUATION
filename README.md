@@ -96,8 +96,7 @@ plot(pmin, Rmax3);
 
 ## Manual Calculation
 
-![WhatsApp Image 2025-11-25 at 21 48 30_361a9f7d](https://github.com/user-attachments/assets/97615202-c16a-4749-9523-a1eda1c885ef)
-
+![WhatsApp Image 2025-11-29 at 06 56 32_f9195086](https://github.com/user-attachments/assets/576be7c5-827f-442a-99e8-34de158a61f1)
 
 
 
